@@ -52,7 +52,9 @@ curl -fsSL https://raw.githubusercontent.com/xemadx/spoof-tunnel/main/install.sh
 curl -fsSL https://raw.githubusercontent.com/xemadx/spoof-tunnel/v0.4.1/install.sh | SPOOF_RELEASE=v0.4.1 bash
 ```
 
-خروجی انتشار شامل `spoof-tunnel-linux-amd64.tar.gz`، نسخهٔ `arm64` و فایل checksum آرشیوها یعنی `SHA256SUMS` است. روی VPS به Go، Node.js یا Rust نیاز ندارید.
+خروجی انتشار شامل بسته‌های `amd64` و `arm64`، فایل `SHA256SUMS` و امضای `SHA256SUMS.sig` است. روی سرور به Go، Node.js یا Rust نیاز ندارید.
+
+نصب‌کننده امضای Ed25519 را با OpenSSL 3 و `xxd` بررسی می‌کند. روی سرورهایی مثل Ubuntu 20.04 از کتابخانهٔ Python `cryptography` استفاده می‌کند و اگر کتابخانه نصب نباشد و `apt-get` در دسترس باشد، بستهٔ `python3-cryptography` را از مخزن سیستم نصب می‌کند.
 
 ## اتصال دو سرور
 

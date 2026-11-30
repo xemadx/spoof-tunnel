@@ -54,6 +54,8 @@ curl -fsSL https://raw.githubusercontent.com/xemadx/spoof-tunnel/v0.4.9/install.
 
 Release packages are `spoof-tunnel-linux-amd64.tar.gz` and `spoof-tunnel-linux-arm64.tar.gz`, accompanied by archive `SHA256SUMS` and a signed `SHA256SUMS.sig`. No Go, Node.js or Rust toolchain is needed on the VPS.
 
+The installer verifies Ed25519 signatures with OpenSSL 3 and `xxd`, or with Python `cryptography` on hosts such as Ubuntu 20.04. If the Python library is missing and `apt-get` is available, the installer installs `python3-cryptography` from the system repositories.
+
 ## Connect two servers
 
 1. Open the panel on both servers. On one, choose **ساخت اتصال** (paired connection builder).
